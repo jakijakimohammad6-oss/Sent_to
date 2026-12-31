@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita - CNA Style</title>
+    <style>
+        /* Pengaturan Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #222222;
+        }
+
+        /* 1. Bagian Header (Ikon Menu & Logo Tengah) */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 25px;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .menu-icon {
+            font-size: 22px;
+            cursor: pointer;
+            color: #f80404;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            color: #1462ce; /* Warna merah khas CNA */
+            letter-spacing: -1px;
+            text-align: center;
+        }
+
+        .logo span {
+            display:ruby-base;
+            font-size: 15px;
+            letter-spacing: 2px;
+            margin-top: -5px;
+        }
+
+        /* Elemen kosong untuk menyeimbangkan posisi logo di tengah */
+        .spacer {
+            width: 24px;
+        }
+
+        /* 2. Bagian Menu Navigasi */
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+            overflow-x: auto; /* Agar bisa digeser di layar kecil */
+            white-space: nowrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ff0808;
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        nav a:hover, nav a.active {
+            color: #e043a7;
+        }
+
+        /* Container Utama */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+
+        /* 3. Bagian Slot Iklan */
+        .ad-section {
+            text-align: center;
+            margin: 15px 0 25px 0;
+        }
+
+        .ad-label {
+            font-size: 10px;
+            color: #999999;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .ad-banner {
+            background: linear-gradient(90deg, #e58ecb 35%, #3e1c3e 35%);
+            height: 90px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 30px;
+            color: white;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        /* 4. Bagian Berita Utama (Hero News) */
+        .hero-news {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .hero-news img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+            background-color: #cccccc;
+        }
+
+        .hero-caption {
+            padding: 15px 0;
+        }
+
+        .hero-caption h2 {
+            font-size: 24px;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .hero-caption p {
+            color: #555555;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+            * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #e0e5ec;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Poppins', sans-serif;
+            padding: 20px;
+        }
+
+        /* Container utama menyerupai rasio poster */
+        .poster {
+            width: 100%;
+            max-width: 500px;
+            background: radial-gradient(circle at 20% 20%, #6f7683 0%, #404752 70%, #1e1f1f 100%);
+            border-radius: 16px;
+            padding: 35px 25px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(104, 80, 222, 0.4);
+            color: #248ecf;
+        }
+
+        /* Dekorasi lengkungan di pojok kanan atas */
+        .poster::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 280px;
+            height: 280px;
+            background: linear-gradient(135deg, #8ed1fc, #3b6998);
+            border-radius: 50%;
+            opacity: 0.6;
+            z-index: 1;
+        }
+
+        .poster::after {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -100px;
+            width: 280px;
+            height: 280px;
+            background: #0d1522;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        /* Bagian Judul */
+        .header {
+            position: relative;
+            z-index: 2;
+            margin-bottom: 30px;
+        }
+
+        .title-top {
+            font-family: 'Anton', sans-serif;
+            font-size: 3.2rem;
+            color: #042a5c;
+            letter-spacing: 2px;
+            line-height: 1;
+            text-shadow: 2px 4px 10px rgba(39, 177, 246, 0.3);
+        }
+
+        .title-bottom {
+            font-family: 'Lilita One', cursive;
+            font-size: 3rem;
+            color: #ffffff;
+            text-align: right;
+            margin-top: -5px;
+            letter-spacing: 1.5px;
+            text-shadow: 3px 5px 12px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Layout Grid untuk Konten */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 20px 15px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Kotak Materi (1-4) */
+        .card {
+            background-color: #1212e7;
+            border-radius: 28px 18px 32px 22px;
+            padding: 20px 18px;
+            position: relative;
+            box-shadow: 0 8px 20px rgba(170, 232, 242, 0.25);
+        }
+
+        .card h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #2b1810;
+            margin-bottom: 6px;
+            padding-right: 35px;
+        }
+
+        .card p {
+            font-size: 0.78rem;
+            line-height: 1.4;
+            color: #3d261c;
+        }
+
+        /* Lingkaran Nomor */
+        .badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 34px;
+            height: 34px;
+            background-color: #f0e4eb;
+            color: #130101;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 700;
+            font-size: 1rem;
+            box-shadow: 0 3px 6px rgba(89, 89, 230, 0.2);
+        }
+
+        /* Area Placeholder Ilustrasi Karakter */
+        .character-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Span span untuk menaruh gambar karakter Anda nanti */
+        .character-box img {
+            width: 140px;
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 10px 12px rgba(0,0,0,0.4));
+        }
+
+        /* Ilustrasi pengganti sementara menggunakan CSS & Emoji */
+        .placeholder-char {
+            font-size: 5.5rem;
+            line-height: 1;
+            filter: drop-shadow(0 8px 10px rgba(0,0,0,0.5));
+            z-index: 2;
+        }
+
+        .pedestal-green {
+            width: 140px;
+            height: 22px;
+            background: linear-gradient(to right, #0a345e, #7c7cb5);
+            border-radius: 50%;
+            margin-top: -10px;
+            box-shadow: 0 6px 0 #487eb0;
+        }
+
+        .pedestal-pink {
+            width: 110px;
+            height: 18px;
+            background-color: #1a7bd6;
+            border-radius: 50%;
+            margin-top: -8px;
+            opacity: 0.85;
+        }
+
+        /* Bintang dekorasi di sekitar karakter 1 */
+        .sparkle {
+            position: absolute;
+            color: #2887e5;
+            font-size: 1.2rem;
+        }
+        .s1 { top: 10px; left: 10px; }
+        .s2 { top: 45px; left: 0px; font-size: 0.8rem; }
+        .s3 { top: 25px; right: 10px; font-size: 1rem; }
+
+        /* Penyesuaian posisi grid agar menyerupai gambar */
+        .char-boy {
+            grid-row: 1 / 3;
+            grid-column: 1 / 2;
+        }
+
+        .card-1 { grid-column: 2 / 3; }
+        .card-2 { grid-column: 2 / 3; }
+        .card-3 { grid-column: 1 / 2; }
+        .card-4 { grid-column: 1 / 2; }
+
+        .char-girl {
+            grid-row: 3 / 5;
+            grid-column: 2 / 3;
+        }
+
+        /* Responsif untuk layar HP kecil */
+        @media (max-width: 420px) {
+            .title-top { font-size: 2.5rem; }
+            .title-bottom { font-size: 2.3rem; }
+            .content-grid { grid-template-columns: 1fr; }
+            .char-boy, .card-1, .card-2, .card-3, .card-4, .char-girl {
+                grid-column: 1 / 2;
+                grid-row: auto;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="menu-icon">&#9776; &#128269;</div>
+        <div class="logo">
+            &#333;
+            <span>FANI</span>
+        </div>
+        <div class="spacer"></div>
+    </header>
+
+    <!-- Navigasi Kategori -->
+    <nav>
+        <a href="#">.profil</a>
+        <a href="#">.foto</a>
+        <a href="#">.puisi</a>
+        <a href="#">.sekolah</a>
+        <a href="#" class="active">.pertemanan</a>
+        <a href="#">.tujuan</a>
+        <a href="#">.pencapaian</a>
+        <a href="#">&rsaquo;</a>
+    </nav>
+    <br>
+
+    <!-- Konten Utama -->
+    <div class="container">
+        
+        <!-- Area Iklan -->
+        <div class="ad-section">
+            <div class="ad-label">TAMPILAN</div>
+            <div class="ad-banner">
+                SELAMAT DATANG DI WEBSITE FANI
+        </div>
+     </div>
+
+    <div class="poster">
+        <!-- Judul Utama -->
+        <div class="header">
+            <div class="title-top">MENGENAL</div>
+            <div class="title-bottom">TEMAN TEMANKU</div>
+        </div>
+
+        <!-- Konten Utama -->
+        <div class="content-grid">
+            
+            <!-- Karakter Anak Laki-laki (Kiri Atas) -->
+            <div class="character-box char-boy">
+                <span class="sparkle s1">✦</span>
+                <span class="sparkle s2">✦</span>
+                <span class="sparkle s3">✦</span>
+                <!-- Ganti div di bawah ini dengan tag <img src="link-gambar-anak-laki.png" alt="Anak Laki-laki"> jika sudah punya aset gambarnya -->
+                <div class="placeholder-char"><img src="c:\Users\LAPTOP-09\AppData\Local\Temp\45f48bce-3e37-417d-8e0e-8a27da9706dc_WhatsApp Unknown 2026-12-31 at 19.41.47.zip.6dc\WhatsApp Image 2026-12-31 at 19.49.35.jpeg"></img></div>
+                <div class="pedestal-green"></div>
+            </div>
+
+            <!-- Kartu 1 -->
+            <div class="card card-1">
+                <div class="badge">1</div>
+                <h2>Sisi Baiknya</h2>
+                <p>Tidak pilih pilih teman</p>
+            </div>
+
+            <!-- Kartu 2 -->
+            <div class="card card-2">
+                <div class="badge">2</div>
+                <h2>Sisi buruknya</h2>
+                <p>Berat tangan, sangat enggan menolong.</p>
+            </div>
+
+            <!-- Kartu 3 -->
+            <div class="card card-3">
+                <div class="badge">3</div>
+                <h2>Sisi baiknya</h2>
+                <p>Serasa keluarga, saling tolong menolong</p>
+            </div>
+
+            <!-- Kartu 4 -->
+            <div class="card card-4">
+                <div class="badge">4</div>
+                <h2>Sisi buruknya</h2>
+                <p>Tidak ada yang setia, semua bermuka dua</p>
+            </div>
+
+            <!-- Karakter Anak Perempuan (Kanan Bawah) -->
+            <div class="character-box char-girl">
+                <!-- Ganti div di bawah ini dengan tag <img src="link-gambar-anak-perempuan.png" alt="Anak Perempuan"> jika sudah punya aset gambarnya -->
+                <div class="placeholder-char"><img src="c:\Users\LAPTOP-09\AppData\Local\Temp\107c756f-57a2-4696-a59e-e9fdbb23a0a0_WhatsApp Unknown 2026-12-31 at 19.41.47.zip.0a0\WhatsApp Image 2026-12-31 at 19.49.36.jpeg"></div>
+                <div class="pedestal-pink"></div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+
+               
+        
