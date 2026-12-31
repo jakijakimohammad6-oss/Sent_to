@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita - CNA Style</title>
+    <style>
+        /* Pengaturan Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #222222;
+        }
+
+        /* 1. Bagian Header (Ikon Menu & Logo Tengah) */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 25px;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .menu-icon {
+            font-size: 22px;
+            cursor: pointer;
+            color: #f80404;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            color: #1462ce; /* Warna merah khas CNA */
+            letter-spacing: -1px;
+            text-align: center;
+        }
+
+        .logo span {
+            display:ruby-base;
+            font-size: 15px;
+            letter-spacing: 2px;
+            margin-top: -5px;
+        }
+
+        /* Elemen kosong untuk menyeimbangkan posisi logo di tengah */
+        .spacer {
+            width: 24px;
+        }
+
+        /* 2. Bagian Menu Navigasi */
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+            overflow-x: auto; /* Agar bisa digeser di layar kecil */
+            white-space: nowrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ff0808;
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        nav a:hover, nav a.active {
+            color: #e043a7;
+        }
+
+        /* Container Utama */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+
+        /* 3. Bagian Slot Iklan */
+        .ad-section {
+            text-align: center;
+            margin: 15px 0 25px 0;
+        }
+
+        .ad-label {
+            font-size: 10px;
+            color: #999999;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .ad-banner {
+            background: linear-gradient(90deg, #e58ecb 35%, #3e1c3e 35%);
+            height: 90px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 30px;
+            color: white;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        /* 4. Bagian Berita Utama (Hero News) */
+        .hero-news {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .hero-news img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+            background-color: #cccccc;
+        }
+
+        .hero-caption {
+            padding: 15px 0;
+        }
+
+        .hero-caption h2 {
+            font-size: 24px;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .hero-caption p {
+            color: #555555;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        
+    </style>
+    
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="menu-icon">&#9776; &#128269;</div>
+        <div class="logo">
+            &#333;
+            <span>FANI</span>
+        </div>
+        <div class="spacer"></div>
+    </header>
+
+    <!-- Navigasi Kategori -->
+    <nav>
+         <a href="#" class="active">.profil</a>
+        <a href="#">.foto</a>
+        <a href="#">.puisi</a>
+        <a href="#">.sekolah</a>
+        <a href="#">.pertemanan</a>
+        <a href="#">.tujuan</a>
+        <a href="#">.pencapaian</a>
+        <a href="#">&rsaquo;</a>
+    </nav>
+
+    <!-- Konten Utama -->
+    <div class="container">
+        
+        <!-- Area Iklan -->
+        <div class="ad-section">
+            <div class="ad-label">TAMPILAN</div>
+            <div class="ad-banner">
+                SELAMAT DATANG DI WEBSITE FANI
+            </div>
+        </div>
+        <!-- Berita Utama -->
+        <article class="hero-news">
+            <!-- Ganti URL src dengan gambar berita Anda sendiri -->
+            <img src="c:\Users\LAPTOP-09\Downloads\WhatsApp Image 2026-12-10 at 15.35.05.jpeg" alt="GambaR PROFIL">
+            <div class="hero-caption">
+                <h2>Website ini di buat oleh fani sebagai bukti hasil latihannya</h2>
+                <p>Hanya berisi tentang fani yang tidak di jelaskan secara detail untuk menjaga prifasinya</p>
+            </div>
+        </article>
+
+    </div>
+
+</body>
+</html>
