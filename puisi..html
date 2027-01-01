@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita - CNA Style</title>
+    <style>
+        /* Pengaturan Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #222222;
+        }
+
+        /* 1. Bagian Header (Ikon Menu & Logo Tengah) */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 25px;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .menu-icon {
+            font-size: 22px;
+            cursor: pointer;
+            color: #f80404;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            color: #1462ce; /* Warna merah khas CNA */
+            letter-spacing: -1px;
+            text-align: center;
+        }
+
+        .logo span {
+            display:ruby-base;
+            font-size: 15px;
+            letter-spacing: 2px;
+            margin-top: -5px;
+        }
+
+        /* Elemen kosong untuk menyeimbangkan posisi logo di tengah */
+        .spacer {
+            width: 24px;
+        }
+
+        /* 2. Bagian Menu Navigasi */
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+            overflow-x: auto; /* Agar bisa digeser di layar kecil */
+            white-space: nowrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ff0808;
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        nav a:hover, nav a.active {
+            color: #e043a7;
+        }
+
+        /* Container Utama */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+
+        /* 3. Bagian Slot Iklan */
+        .ad-section {
+            text-align: center;
+            margin: 15px 0 25px 0;
+        }
+
+        .ad-label {
+            font-size: 10px;
+            color: #999999;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .ad-banner {
+            background: linear-gradient(90deg, #e58ecb 35%, #3e1c3e 35%);
+            height: 90px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 30px;
+            color: white;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        /* 4. Bagian Berita Utama (Hero News) */
+        .hero-news {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .hero-news img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+            background-color: #cccccc;
+        }
+
+        .hero-caption {
+            padding: 15px 0;
+        }
+
+        .hero-caption h2 {
+            font-size: 24px;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .hero-caption p {
+            color: #555555;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        
+    </style>
+    
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="menu-icon">&#9776; &#128269;</div>
+        <div class="logo">
+            &#333;
+            <span>FANI</span>
+        </div>
+        <div class="spacer"></div>
+    </header>
+
+    <!-- Navigasi Kategori -->
+    <nav>
+        <a href="#">.profil</a>
+        <a href="#">.foto</a>
+        <a href="#" class="active">.puisi</a>
+        <a href="#">.sekolah</a>
+        <a href="#">.pertemanan</a>
+        <a href="#">.tujuan</a>
+        <a href="#">.pencapaian</a>
+        <a href="#">&rsaquo;</a>
+    </nav>
+
+    <!-- Konten Utama -->
+    <div class="container">
+        
+        <!-- Area Iklan -->
+        <div class="ad-section">
+            <div class="ad-label">TAMPILAN</div>
+            <div class="ad-banner">
+                SELAMAT DATANG DI WEBSITE FANI
+            </div>
+        </div>
+        <bgcolor="#D7E7F3">
+<font face="verdana">
+<p align="center"><font size="4"><b>puisi puisi hati</b></font></p>
+<center>
+<table border="1" style="border-collapse:collapse" bgcolor="white" bordercolor="black" width="60%" cellpadding="8">
+<tr><td>
+<p><font size="2"><b>sebuah puisis untuk sahabatku</b></font></p><br>
+<font size="2"><i>
+Kita tidak selalu punya waktu untuk bertemu,<br>
+tapi entah bagaimana, kabarmu selalu terasa dekat.<br>
+Di antara hari yang riuh dan kepala yang penuh,<br>
+ada namamu yang membuat napas jadi sedikit lega.<br>
+Terima kasih sudah mendengar cerita yang berulang,<br>
+menertawakan hal-hal kecil yang tidak masuk akal,<br>
+dan tetap tinggal meski jarak atau kesibukan sempat menjarak.<br>
+Semoga langkahmu ringan,<br>
+dan ke mana pun hari membawamu,<br>
+selalu ada ruang untuk pulang—ke tenang, ke tawa, dan ke kita.<br>
+</i></font>
+</td></tr>
+<tr><td align="right"><font size="2">oleh: fani</font></td></tr>
+<tr><td>
+    <p><font size="2"><b>Kawan Tidak Tergantikan</b></font></p><br>
+    <font size="2"><i>
+Senja di sore hari, menandakan petang akan menyelimuti bumi<br>
+Surya berganti rembulan malam<br>
+Mendung gelap terhias gugusan bintang Pelangi lenyap tertutup langit hitam<br>
+<br>
+Fajar pagi, memberi saksi pada bumi Malam telah usai<br>
+Mentari menduduki tahtanya kembali<br>
+Terpancar indah sang kemuning pagi<br>
+<br>
+Kawan, itu hanyalah perputaran<br>
+Pergantian tahta dan singgasana<br>
+Berbeda dengan hadirmu<br>
+Tak 'kan tergantikan<br>
+Walau beriming emas di seluruh dunia<br>
+<tr><td align="right"><font size="2">oleh : Sita Latifah H</font></td></tr>
+    </i>
+</td></tr>
+<tr><td>
+    <p><font size="2"><b>Arti Sahabat</b></font></p><br>
+    <font size="2"><i>
+Satu hal yang pasti dalam persahabatan<br>
+Selalu indah dalam kehadiran<br>
+Membuka setiap pintu-pintu kebenaran<br>
+Bak cahaya menuntun dalam kegelapan<br>
+<br>
+Satu hal yang pasti dalam kebersamaan<br>
+Selalu ada meluruskan arti perjuangan<br>
+Menopang jiwa dalam pergaulan<br>
+Menentukan baik buruknya jalan kehidupan<br>
+<br>
+Mengiringi perubahan zaman<br>
+Dunia ini akan larut dalam kefanaan<br>
+Salah melangkah maka salah berjalan<br>
+Sekali itu kau akan kehilangan kemerdekaan<br>
+<br>
+Berpeganglah pada kepercayaan teman<br>
+Jangan sampai itu dikhianati lebih dihancurkan<br>
+Sejauh apapun kau menghilang dalam keheningan<br>
+Tetap akhirnya kau kembali pada lingkaran persahabatan<br>
+
+<tr><td align="right"><font size="2">oleh : Joy Rema Kamaruddin</font></td></tr>
+    </i>
+</td></tr>
+<tr><td>
+    <p><font size="2"><b>Sahabat Pilihan</b></font></p><br>
+    <font size="2"><i>
+Kau hadir saat hidupku sepi<br>
+Kau datang membawa keceriaan hati<br>
+Tawamu selalu mengisi hari<br>
+Sedihmu membuat kebekuan hati<br>
+<br>
+Sahabat pilihan saling berbagi<br>
+Dalam senang dan gundah<br>
+Dalam riang dan nelangsa<br>
+Menghibur dan lenyapkan duka<br>
+<br>
+Meski kadang beda pendapat<br>
+Namun tak dapat menorehkan luka<br>
+Karena pengertian yang ada<br>
+Telah terpatri di hati kita<br>
+<br>
+Terima kasih sahabat<br>
+Bertahun sudah mengisi hariku<br>
+Semoga kita selalu bersama<br>
+Sampai di Jannah<br>
+Sang Maha Pencipta<br>
+<tr><td align="right"><font size="2">oleh : Sri Suhartinah </font></td></tr>
+    </i>
+</td></tr><tr><td>
+    <p><font size="2"><b>Janji Seorang Sahabat</b></font></p><br>
+    <font size="2"><i>
+Kita bertemu, lalu saling bertegur sapa<br>
+Kita bicara tentang banyak hal yang ada<br>
+Kisah indah tentangmu<br>
+Atau kisah sedih tentangku<br>
+<br>
+Kisah indahmu membuatku bahagia<br>
+Kisah sedihku pun membuatmu menangis<br>
+Kita merasakan apa yang kita rasa satu sama lain<br>
+Tawa dan tangis kita akhirnya mengikat janji<br>
+<br>
+Kita semakin dewasa<br>
+Suka dan duka mulai hilang di kisah kita<br>
+Waktu semakin menjadi sedikit<br>
+Pertemuan kita pun semakin sulit<br>
+<br>
+Jarak tidak akan bisa menjauhkan kita<br>
+Kita telah berjanji satu sama lain<br>
+Malam ini<br>
+Kita akan tertawa dan bercerita lagi sampai pagi<br>
+<tr><td align="right"><font size="2">oleh : Dewie Sudarsi</font></td></tr>
+    </i>
+</td></tr><tr><td>
+    <p><font size="2"><b>Sahabat Sesurga</b></font></p><br>
+    <font size="2"><i>
+Aku diam ...<br>
+Bukan berarti aku harus menegurmu<br>
+Tapi karenaku belum pantas menjadi panutanmu<br>
+Tersebab itu aku mohon jangan pernah mengadu<br>
+<br>
+Ketika aku khilaf<br>
+Jangan salahkan aku<br>
+Genggamlah tanganku<br>
+Dan tegurlah aku dengan cara halusmu<br>
+<br>
+Haus ilmu pun tak menjadi soalku<br>
+Karena aku pun banyak belajar darimu<br>
+Menggiring bersama ke majelis ilmu<br>
+Dan menatap bersama dalam surgaMu<br>
+<tr><td align="right"><font size="2">oleh : Yuyun Setiawati</font></td></tr>
+    </i>
+</td></tr>
+</table>
+</center>
+</font>
